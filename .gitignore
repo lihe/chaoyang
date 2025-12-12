@@ -1,0 +1,69 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.Python
+env/
+venv/
+venv_new/
+ENV/
+.venv
+
+# Virtual environments
+venv/
+venv_new/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data files (large files)
+*.nii.gz
+*.nrrd
+*.stl
+*.npz
+*.zip
+*.json
+DATA/
+datatest/
+guanmai/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# Logs
+*.log
+*.txt
+!requirements.txt
+!README.md
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.ims
+*.py~
+\#*\#
+*.manifest
+*.spec
+
+
+
